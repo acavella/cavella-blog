@@ -94,7 +94,7 @@ Perform the initial backup to your new remote bucket:
 
 We can automate future backups using a cronjob. It's as simple as adding the backup command we ran above to the systems crontab. The example below configures a backup to run every Saturday at 1 AM.
 
-    crontab -e 
-    
-    0 1 * * 6 /bin/rclone/rclone sync -i /mnt/HD/HD_a2/share/ remote:bucket
-    
+```
+crontab -e 
+0 1 * * 6 /bin/rclone/rclone sync -i /mnt/HD/HD_a2/share/ remote:bucket
+```
