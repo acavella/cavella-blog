@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkcavella_blog=self.webpackChunkcavella_blog||[]).push([["1668"],{6569(e,a,l){l.r(a),l.d(a,{default:()=>o});var r=l(4848);l(6540);var s=l(4164),c=l(4308),u=l(8287),n=l(2831),t=l(1085);function o(e){return(0,r.jsx)(c.e3,{className:(0,s.A)(u.G.wrapper.docsPages),children:(0,r.jsx)(t.A,{children:(0,n.v)(e.route.routes)})})}}}]);

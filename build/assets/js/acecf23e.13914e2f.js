@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkcavella_blog=self.webpackChunkcavella_blog||[]).push([["3220"],{1912(l){l.exports=JSON.parse('{"blogBasePath":"/blog","blogTitle":"Blog","authorsListPath":"/blog/authors"}')}}]);
