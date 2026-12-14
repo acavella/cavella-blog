@@ -23,7 +23,7 @@ I'm not going to go into much detail here, as managing your Backblaze account is
 
 #### Install rclone on WD MyCloud
 
-```
+```bash
 cd /mnt/HD/HD_a2/Nas_Prog/
 wget --no-check-certificate https://downloads.rclone.org/rclone-current-linux-arm-v7.zip
 unzip rclone-current-linux-arm-v7.zip
@@ -35,66 +35,70 @@ ln -s /mnt/HD/HD_a2/Nas_Prog/rclone-<version>-linux-arm-v7/rclone /bin/rclone
 
 The following steps show the steps to configure the remote connection to B2 using rclone, create a new remote bucket and generate your initial remote backup.
 
-    cd /bin/rclone
-    
-    ./rclone config
-    
-    No remotes found - make a new one
-    n) New remote
-    q) Quit config
-    n/q> n
-    name> remote
-    Type of storage to configure.
-    Choose a number from below, or type in your own value
-    [snip]
-    XX / Backblaze B2
-       \ "b2"
-    [snip]
-    Storage> b2
-    Account ID or Application Key ID
-    account> 123456789abc
-    Application Key
-    key> 0123456789abcdef0123456789abcdef0123456789
-    Endpoint for the service - leave blank normally.
-    endpoint>
-    Remote config
-    --------------------
-    [remote]
-    account = 123456789abc
-    key = 0123456789abcdef0123456789abcdef0123456789
-    endpoint =
-    --------------------
-    y) Yes this is OK
-    e) Edit this remote
-    d) Delete this remote
-    y/e/d> y
-    
+```bash
+cd /bin/rclone
+./rclone config
+
+No remotes found - make a new one
+n) New remote
+q) Quit config
+n/q> n
+name> remote
+Type of storage to configure.
+Choose a number from below, or type in your own value
+[snip]
+XX / Backblaze B2
+    \ "b2"
+[snip]
+Storage> b2
+Account ID or Application Key ID
+account> 123456789abc
+Application Key
+key> 0123456789abcdef0123456789abcdef0123456789
+Endpoint for the service - leave blank normally.
+endpoint>
+Remote config
+--------------------
+[remote]
+account = 123456789abc
+key = 0123456789abcdef0123456789abcdef0123456789
+endpoint =
+--------------------
+y) Yes this is OK
+e) Edit this remote
+d) Delete this remote
+y/e/d> y
+```
 
 View all buckets on the remote:
 
-    ./rclone lsd remote
-    
+```bash
+./rclone lsd remote
+```
 
 Create a new bucket:
 
-    ./rclone mkdir remote:bucket0
-    
+```bash
+./rclone mkdir remote:bucket0
+```
 
 List the contents of a bucket:
 
-    ./rclone ls remote:bucket0
-    
+```bash
+./rclone ls remote:bucket0
+```
 
 Perform the initial backup to your new remote bucket:
 
-    ./rclone sync -i /mnt/HD/HD_a2/share/ remote:bucket
-    
+```bash
+./rclone sync -i /mnt/HD/HD_a2/share/ remote:bucket
+```
 
 #### Automating future incremental backups
 
 We can automate future backups using a cronjob. It's as simple as adding the backup command we ran above to the systems crontab. The example below configures a backup to run every Saturday at 1 AM.
 
-```
+```bash
 crontab -e 
 0 1 * * 6 /bin/rclone/rclone sync -i /mnt/HD/HD_a2/share/ remote:bucket
 ```
