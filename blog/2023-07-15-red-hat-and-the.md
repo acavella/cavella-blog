@@ -5,7 +5,7 @@ authors: cavella
 tags: [tutorials]
 ---
 
-To date I've been fairly quiet on the latest IBM/Red Hat decisions. Over the past few weeks I've seen many posts sharing various opinions one way or another. Some people have been very critical of Red Hat's decision to stop publishing RHEL sources to `git.centos.org`. <!-- truncate -->What does this mean, the shortest explanation, distributions such as [Rocky Linux](https://rockylinux.org/news/brave-new-world-path-forward/) and [AlmaLinux](https://almalinux.org/blog/future-of-almalinux/) who rely on these sources to build their downstream distrubution will need to find another way forward.
+To date I've been fairly quiet on the latest IBM/Red Hat decisions. Over the past few weeks I've seen many posts sharing various opinions one way or another. Some people have been very critical of Red Hat's decision to stop publishing RHEL sources to `git.centos.org`. What does this mean, the shortest explanation, distributions such as [Rocky Linux](https://rockylinux.org/news/brave-new-world-path-forward/) and [AlmaLinux](https://almalinux.org/blog/future-of-almalinux/) who rely on these sources to build their downstream distrubution will need to find another way forward.
 
 Various distributions that rely on the RHEL sources have each responded in their own way. Rocky has confirmed that they will continue to build their 1:1 RHEL clone using sources gained from other places. Both Alma and Oracle Linux said they will no longer be producing a 1:1 clone, but a compatible OS. The SUSE company has pledged to spend $10 million to create a RHEL fork and create a foundation to maintain it.
 
