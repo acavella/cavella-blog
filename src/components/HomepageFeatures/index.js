@@ -1,51 +1,42 @@
 import clsx from 'clsx';
-import Heading from '@theme/Heading';
+import Link from '@docusaurus/Link';
 import styles from './styles.module.css';
 
 const FeatureList = [
   {
-    title: 'Easy to Use',
-    Svg: require('@site/static/img/undraw_docusaurus_mountain.svg').default,
-    description: (
-      <>
-        Docusaurus was designed from the ground up to be easily installed and
-        used to get your website up and running quickly.
-      </>
-    ),
+    number: '01',
+    title: 'Projects',
+    description: 'Security research, infrastructure, and tools from the lab.',
+    to: '/docs/intro',
+    label: 'Browse projects',
   },
   {
-    title: 'Focus on What Matters',
-    Svg: require('@site/static/img/undraw_docusaurus_tree.svg').default,
-    description: (
-      <>
-        Docusaurus lets you focus on your docs, and we&apos;ll do the chores. Go
-        ahead and move your docs into the <code>docs</code> directory.
-      </>
-    ),
+    number: '02',
+    title: 'Field notes',
+    description: 'Writing on technology, systems, and things learned along the way.',
+    to: '/blog',
+    label: 'Read recent posts',
   },
   {
-    title: 'Powered by React',
-    Svg: require('@site/static/img/undraw_docusaurus_react.svg').default,
-    description: (
-      <>
-        Extend or customize your website layout by reusing React. Docusaurus can
-        be extended while reusing the same header and footer.
-      </>
-    ),
+    number: '03',
+    title: 'Open source',
+    description: 'Small utilities, configuration, and experiments shared on GitHub.',
+    href: 'https://github.com/acavella',
+    label: 'Visit GitHub',
   },
 ];
 
-function Feature({Svg, title, description}) {
+function Feature({number, title, description, to, href, label}) {
+  const linkProps = to ? {to} : {href};
   return (
-    <div className={clsx('col col--4')}>
-      <div className="text--center">
-        <Svg className={styles.featureSvg} role="img" />
-      </div>
-      <div className="text--center padding-horiz--md">
-        <Heading as="h3">{title}</Heading>
-        <p>{description}</p>
-      </div>
-    </div>
+    <article className={clsx(styles.featureCard)}>
+      <p className={styles.featureNumber}>{number}</p>
+      <h2 className={styles.featureTitle}>{title}</h2>
+      <p className={styles.featureDescription}>{description}</p>
+      <Link className={styles.featureLink} {...linkProps}>
+        {label} <span aria-hidden="true">-&gt;</span>
+      </Link>
+    </article>
   );
 }
 
@@ -53,9 +44,9 @@ export default function HomepageFeatures() {
   return (
     <section className={styles.features}>
       <div className="container">
-        <div className="row">
-          {FeatureList.map((props, idx) => (
-            <Feature key={idx} {...props} />
+        <div className={styles.featuresGrid}>
+          {FeatureList.map((feature) => (
+            <Feature key={feature.number} {...feature} />
           ))}
         </div>
       </div>

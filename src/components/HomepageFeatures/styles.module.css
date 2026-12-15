@@ -1,11 +1,61 @@
 .features {
-  display: flex;
-  align-items: center;
-  padding: 2rem 0;
+  padding: 3rem 0 5rem;
   width: 100%;
 }
 
-.featureSvg {
-  height: 200px;
-  width: 200px;
+.featuresGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.featureCard {
+  display: flex;
+  min-height: 240px;
+  flex-direction: column;
+  padding: 1.5rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 8px;
+  background: var(--ifm-background-surface-color);
+  transition:
+    border-color 160ms ease,
+    transform 160ms ease;
+}
+
+.featureCard:hover {
+  transform: translateY(-3px);
+  border-color: rgba(182, 242, 122, 0.55);
+}
+
+.featureNumber {
+  margin-bottom: 1.5rem;
+  color: var(--ifm-color-primary);
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.85rem;
+}
+
+.featureTitle {
+  margin-bottom: 0.6rem;
+  font-size: 1.35rem;
+}
+
+.featureDescription {
+  flex: 1;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.featureLink {
+  width: fit-content;
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.9rem;
+}
+
+@media screen and (max-width: 996px) {
+  .featuresGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .featureCard {
+    min-height: 0;
+  }
 }

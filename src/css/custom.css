@@ -6,24 +6,87 @@
 
 /* You can override the default Infima variables here. */
 :root {
-  --ifm-color-primary: #668000;
-  --ifm-color-primary-dark: #5c7300;
-  --ifm-color-primary-darker: #576d00;
-  --ifm-color-primary-darkest: #475a00;
-  --ifm-color-primary-light: #708d00;
-  --ifm-color-primary-lighter: #759300;
-  --ifm-color-primary-lightest: #85a600;
-  --ifm-background-color: #fffffc;
+  --ifm-color-primary: #567d35;
+  --ifm-color-primary-dark: #4d7030;
+  --ifm-color-primary-darker: #496a2d;
+  --ifm-color-primary-darkest: #3c5725;
+  --ifm-color-primary-light: #5f8a3a;
+  --ifm-color-primary-lighter: #63903d;
+  --ifm-color-primary-lightest: #72a34a;
+  --ifm-background-surface-color: #fff;
+  --ifm-font-family-monospace: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
 }
 
-/* For readability concerns, you should choose a lighter palette in dark mode. */
 [data-theme='dark'] {
-  --ifm-color-primary: #98ce00;
-  --ifm-color-primary-dark: #89b900;
-  --ifm-color-primary-darker: #81af00;
-  --ifm-color-primary-darkest: #6a9000;
-  --ifm-color-primary-light: #a7e300;
-  --ifm-color-primary-lighter: #afed00;
-  --ifm-color-primary-lightest: #c0ff0d;
-  --ifm-background-color: #001011;
+  --ifm-color-primary: #b6f27a;
+  --ifm-color-primary-dark: #a4da6e;
+  --ifm-color-primary-darker: #9bd067;
+  --ifm-color-primary-darkest: #7eaa54;
+  --ifm-color-primary-light: #c2f58d;
+  --ifm-color-primary-lighter: #c9f79a;
+  --ifm-color-primary-lightest: #defbc0;
+  --ifm-background-color: #0b100f;
+  --ifm-background-surface-color: #121a17;
+  --ifm-navbar-background-color: rgba(11, 16, 15, 0.88);
+  --ifm-footer-background-color: #080c0b;
+  --ifm-font-color-base: #c4d0c8;
+  --ifm-heading-color: #edf5ef;
+  --ifm-link-color: #b6f27a;
+  --ifm-link-hover-color: #d0ff9a;
+  --ifm-color-emphasis-100: #151e1a;
+  --ifm-color-emphasis-200: #202b25;
+  --ifm-color-emphasis-300: #2b3931;
+  --ifm-toc-border-color: #29352e;
+  --ifm-hr-border-color: #29352e;
+  --ifm-code-background: #17211b;
+  --ifm-navbar-shadow: 0 1px 0 rgba(182, 242, 122, 0.08);
+
+  body {
+    background-color: var(--ifm-background-color);
+    background-image:
+      linear-gradient(rgba(182, 242, 122, 0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(182, 242, 122, 0.035) 1px, transparent 1px);
+    background-size: 40px 40px;
+    background-position: center top;
+  }
+
+  .navbar {
+    backdrop-filter: blur(12px);
+  }
+
+  .navbar__title,
+  .menu__link,
+  .footer__title {
+    font-weight: 600;
+  }
+
+  .button--secondary {
+    color: var(--ifm-font-color-base);
+    background-color: #17211b;
+    border-color: var(--ifm-color-emphasis-300);
+  }
+
+  .button--primary {
+    color: #10170d;
+  }
+
+  .button--secondary:hover {
+    color: var(--ifm-heading-color);
+    background-color: #202b25;
+    border-color: rgba(182, 242, 122, 0.45);
+  }
+
+  .footer {
+    border-top: 1px solid rgba(182, 242, 122, 0.12);
+  }
+
+  .theme-doc-markdown,
+  .blog-wrapper {
+    --ifm-heading-color: #edf5ef;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ifm-color-primary);
+    outline-offset: 3px;
+  }
 }

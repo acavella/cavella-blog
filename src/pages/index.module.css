@@ -1,23 +1,66 @@
-/**
- * CSS files with the .module.css suffix will be treated as CSS modules
- * and scoped locally.
- */
-
 .heroBanner {
-  padding: 4rem 0;
-  text-align: center;
-  position: relative;
-  overflow: hidden;
+  padding: clamp(5rem, 12vw, 9rem) 0 clamp(4rem, 8vw, 6rem);
+  border-bottom: 1px solid rgba(182, 242, 122, 0.12);
 }
 
-@media screen and (max-width: 996px) {
-  .heroBanner {
-    padding: 2rem;
-  }
+.heroContent {
+  max-width: 760px;
+}
+
+.eyebrow {
+  margin-bottom: 1.25rem;
+  color: var(--ifm-color-primary);
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+}
+
+.heroTitle {
+  margin-bottom: 1rem;
+  font-size: clamp(3rem, 8vw, 5.5rem);
+  letter-spacing: -0.06em;
+  line-height: 1;
+}
+
+.heroSubtitle {
+  max-width: 620px;
+  margin-bottom: 2rem;
+  color: var(--ifm-color-emphasis-700);
+  font-size: clamp(1.1rem, 2vw, 1.35rem);
 }
 
 .buttons {
   display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
   align-items: center;
-  justify-content: center;
+}
+
+.buttons :global(.button) {
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.buttons :global(.button--primary) {
+  background-color: var(--ifm-color-primary);
+  border-color: var(--ifm-color-primary);
+}
+
+.secondaryButton {
+  border-color: var(--ifm-color-emphasis-300);
+}
+
+@media screen and (max-width: 576px) {
+  .heroBanner {
+    padding: 4rem 0;
+  }
+
+  .buttons {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .buttons :global(.button) {
+    width: 100%;
+  }
 }
