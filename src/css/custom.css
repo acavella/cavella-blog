@@ -13,8 +13,18 @@
   --ifm-color-primary-light: #5f8a3a;
   --ifm-color-primary-lighter: #63903d;
   --ifm-color-primary-lightest: #72a34a;
-  --ifm-background-surface-color: #fff;
+  --ifm-background-color: #f3f4f1;
+  --ifm-background-surface-color: #f9faf7;
   --ifm-font-family-monospace: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+}
+
+body {
+  background-color: var(--ifm-background-color);
+  background-image:
+    linear-gradient(rgba(86, 125, 53, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(86, 125, 53, 0.06) 1px, transparent 1px);
+  background-size: 40px 40px;
+  background-position: center top;
 }
 
 [data-theme='dark'] {
