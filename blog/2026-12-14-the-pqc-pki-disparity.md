@@ -9,6 +9,8 @@ Quick clarification on a recent homelab post: I mentioned my new EJBCA deploymen
 
 Working in the PKI space, the fragmented state of real-world implementations still surprises me. The PKI community has some of the clearest, most thorough RFCs in the industry, yet vendor implementations diverge wildly. Revocation handling, private key generation and storage, CSR workflows, and trust store management vary drastically from system to system—even when the underlying standards leave little room for ambiguity.
 
+{/* truncate */}
+
 Now, with accelerated AI/SI developments and the NSA advising an immediate transition to Post-Quantum Cryptography (PQC), the urgency is higher than ever: [NSA Press Release](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
 
 To make sure I am ready to execute both personally and professionally, I stood up a parallel PQC-compliant trust chain in my homelab and started auditing what devices I can migrate.

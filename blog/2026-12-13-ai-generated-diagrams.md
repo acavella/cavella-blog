@@ -9,6 +9,8 @@ Using simple YAML config to describe the layout of my home network, AI takes wha
 
 I used to spend hours fighting with drag-and-drop tools, manually updating lines and boxes whenever my homelab changed. Now, a simple YAML file defines the nodes, subnets, and connections, and an AI tool generates a clean, readable architecture diagram instantly.
 
+{/* truncate */}
+
 Current topology in this build:
    • Edge & Routing: FiOS 1Gbps ingress → Ubiquiti EdgeRouter 4 
    • Network Segmentation: Prod VLAN, IoT VLAN, and dedicated Lab VLAN 

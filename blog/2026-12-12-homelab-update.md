@@ -9,6 +9,8 @@ For the better part of the last year, my homelab was on cruise control. It sat m
 
 A few months ago, after shaking off some of my own "personal rust," I decided it was time to dig back in.
 
+{/* truncate */}
+
 What started as a quick cleanup turned into a full-blown revival:
 
 - 🧹 The Facelift & Infrastructure Refresh: I stripped down my 12U rack, retired some aging Raspberry Pi clusters, and overhauled my 3-node x64 mini-PC Proxmox cluster. I rewired the entire setup with a new patch panel and custom-length cables. There is something profoundly satisfying about clean, calculated cable management.
