@@ -21,4 +21,4 @@ Massive respect to the UI/UX designers out there. Building reliable systems unde
 
 For anyone else running Home Assistant (or building internal tools for non-technical users): what’s your #1 rule for keeping dashboards clean and actually usable?
 
-![](./img/1797803848422.jpeg)
+![Home Assistant Dashboards](./img/1797803848422.jpeg)
